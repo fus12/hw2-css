@@ -1,0 +1,53 @@
+/* Skip to Main Content */
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background-color: #ffffff;
+  color: #000000;
+  padding: 5px;
+}
+
+/* Navigation */
+nav {
+  display: inline-block;
+  width: 80%;
+}
+
+/* Only images inside nav */
+nav img {
+  width: 10%;
+}
+
+/* Commented out li styling */
+/*
+li {
+  list-style-type: none;
+  padding: 10px;
+}
+*/
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 20px;
+}
+
+/* Only images inside grid */
+.grid img {
+  width: 100%;
+}
+
+/* Flex layout */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
